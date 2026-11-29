@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0048-rotate-image) |
+| [0189-rotate-array](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0189-rotate-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0189-rotate-array) |
 | [0496-next-greater-element-i](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0875-koko-eating-bananas) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0061-rotate-list) |
+| [0189-rotate-array](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0189-rotate-array) |
 ## Queue
 |  |
 | ------- |
