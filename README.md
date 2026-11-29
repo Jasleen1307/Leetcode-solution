@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0014-longest-common-prefix) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0048-rotate-image](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0048-rotate-image) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0011-container-with-most-water) |
 | [0061-rotate-list](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0189-rotate-array) |
@@ -134,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0075-sort-colors) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Jasleen1307/Leetcode-solution/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
